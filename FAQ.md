@@ -1,9 +1,3 @@
-
----
-
-## ❓ FAQ
-
-```markdown
 # FAQ
 
 **Q1: My species name isn’t matching even though it looks correct. Why?**  
