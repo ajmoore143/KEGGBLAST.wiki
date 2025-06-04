@@ -5,7 +5,7 @@ KEGGBLAST provides two ways to BLAST your newly exported FASTA files against NCB
 | Tool     | Interface   | Output Format | Taxonomic Filter | Notes                               |
 | -------- | ----------- | ------------- | ---------------- | ----------------------------------- |
 | gget     | Python API  | JSON          | ❌ No             | Fast setup, minimal dependencies    |
-| NCBI API | HTTP POST   |JSON)          | ✅ Yes (`txid…`)  | Full taxonomy support, needs API key|
+| NCBI API | HTTP POST   |JSON          | ✅ Yes (`txid…`)  | Full taxonomy support, needs API key|
 
 ---
 
