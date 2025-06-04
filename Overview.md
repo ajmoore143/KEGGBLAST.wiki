@@ -17,5 +17,3 @@ KEGGBLAST automates the common steps required to go from a KEGG Orthology (KO) e
 **Dependencies / Prerequisites:**
 - Python 3.7+  
 - The `keggblast` package (install via `pip install .`)  
-- Optionally: NCBI API key (if using `run_ncbi_blast_all`)  
-- BLAST installed locally, or internet access for gget/NCBI HTTP requests
